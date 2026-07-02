@@ -1,0 +1,107 @@
+{
+ "_liked_by": "[\"Administrator\"]",
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "INSPECT-.YYYY.-.###",
+ "creation": "2026-06-25 23:34:50.494016",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "informasi_dasar_section",
+  "handover_form",
+  "device",
+  "inspection_date",
+  "hasil_pemeriksaan_section",
+  "inspector",
+  "overall_result",
+  "inspection_results"
+ ],
+ "fields": [
+  {
+   "fieldname": "handover_form",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Formulir Penyerahan",
+   "options": "Device Handover Form"
+  },
+  {
+   "fieldname": "device",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Perangkat",
+   "options": "Device",
+   "reqd": 1
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "label": "Tanggal Pengecekan"
+  },
+  {
+   "fieldname": "overall_result",
+   "fieldtype": "Select",
+   "label": "Hasil Keseluruhan",
+   "options": "\nLolos\nTidak Lolos"
+  },
+  {
+   "fieldname": "inspector",
+   "fieldtype": "Link",
+   "label": "Pemeriksa",
+   "options": "User"
+  },
+  {
+   "fieldname": "inspection_results",
+   "fieldtype": "Table",
+   "label": "Hasil Pengecekan",
+   "options": "Device Inspection Result"
+  },
+  {
+   "fieldname": "informasi_dasar_section",
+   "fieldtype": "Section Break",
+   "label": "Informasi Dasar"
+  },
+  {
+   "fieldname": "hasil_pemeriksaan_section",
+   "fieldtype": "Section Break",
+   "label": "Hasil Pemeriksaan"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-27 15:17:08.993533",
+ "modified_by": "Administrator",
+ "module": "Asset Handover",
+ "name": "Device Inspection Form",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "IT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "IT Staff",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

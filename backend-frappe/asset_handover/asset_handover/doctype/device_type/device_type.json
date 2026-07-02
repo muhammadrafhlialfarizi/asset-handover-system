@@ -1,0 +1,84 @@
+{
+ "_liked_by": "[\"Administrator\"]",
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:device_type_name",
+ "creation": "2026-06-25 18:55:38.489144",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "informasi_jenis_perangkat_section",
+  "device_type_name",
+  "description",
+  "poin_inspeksi_section",
+  "inspection_points"
+ ],
+ "fields": [
+  {
+   "fieldname": "device_type_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nama Jenis Perangkat",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Deskripsi"
+  },
+  {
+   "fieldname": "poin_inspeksi_section",
+   "fieldtype": "Section Break",
+   "label": "Inspeksi"
+  },
+  {
+   "fieldname": "inspection_points",
+   "fieldtype": "Table",
+   "label": "Poin Inspeksi",
+   "options": "Device Inspection Point Template"
+  },
+  {
+   "fieldname": "informasi_jenis_perangkat_section",
+   "fieldtype": "Section Break",
+   "label": "Informasi Jenis Perangkat"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-27 15:08:18.907469",
+ "modified_by": "Administrator",
+ "module": "Asset Handover",
+ "name": "Device Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "IT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "IT Staff",
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

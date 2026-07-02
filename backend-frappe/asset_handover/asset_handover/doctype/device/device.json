@@ -1,0 +1,130 @@
+{
+ "_liked_by": "[\"Administrator\"]",
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "DEV-.YYYY.-.###",
+ "creation": "2026-06-25 19:22:17.452223",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "informasi_perangkat_section",
+  "device_name",
+  "category",
+  "device_type",
+  "inventory_no",
+  "purchase_date",
+  "kondisi_dan_status_section",
+  "current_holder",
+  "condition",
+  "status",
+  "quantity"
+ ],
+ "fields": [
+  {
+   "fieldname": "device_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nama Perangkat",
+   "reqd": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Kategori",
+   "options": "Satuan\nGabungan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "device_type",
+   "fieldtype": "Link",
+   "label": "Jenis Perangkat",
+   "options": "Device Type"
+  },
+  {
+   "fieldname": "inventory_no",
+   "fieldtype": "Data",
+   "label": "Nomor Inventaris",
+   "unique": 1
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Int",
+   "label": "Jumlah Stok"
+  },
+  {
+   "fieldname": "condition",
+   "fieldtype": "Select",
+   "label": "Kondisi",
+   "options": "Baik\nRusak Ringan\nRusak Berat",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Tersedia\nDipegang Karyawan\nDalam Perbaikan\nNonaktif"
+  },
+  {
+   "fieldname": "current_holder",
+   "fieldtype": "Link",
+   "label": "Pemegang Saat Ini",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "purchase_date",
+   "fieldtype": "Date",
+   "label": "Tanggal Pembelian"
+  },
+  {
+   "fieldname": "informasi_perangkat_section",
+   "fieldtype": "Section Break",
+   "label": "Informasi Perangkat"
+  },
+  {
+   "fieldname": "kondisi_dan_status_section",
+   "fieldtype": "Section Break",
+   "label": "Kondisi dan Status"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-27 15:06:38.535057",
+ "modified_by": "Administrator",
+ "module": "Asset Handover",
+ "name": "Device",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "IT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "IT Staff",
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "inventory_no, device_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "device_name"
+}

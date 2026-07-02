@@ -1,0 +1,15 @@
+# Flutter
+frontend-flutter/build/
+frontend-flutter/.dart_tool/
+frontend-flutter/.flutter-plugins
+frontend-flutter/.flutter-plugins-dependencies
+frontend-flutter/.packages
+
+# Python / Frappe
+backend-frappe/**/__pycache__/
+backend-frappe/**/*.pyc
+*.egg-info/
+
+# Misc
+.DS_Store
+*.log
